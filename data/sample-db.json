@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password_hash": "$2b$10$wIG6npOueepzgm5AUBhx/O88vB0Pk4bVhsViOSMIaS9nzc2I7.TiC",
+      "created_at": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "adasd",
+      "email": "asdsa2@g.com",
+      "password_hash": "$2b$10$i8kHQClhcCvFQFy2mPnLvezpUdJx5Le7rmi7PEbWuIFqiYy1YexSq",
+      "created_at": "2026-08-05T18:38:31.491Z"
+    },
+    {
+      "id": 3,
+      "name": "asdasd",
+      "email": "adsasd@gmail.com",
+      "password_hash": "$2b$10$358D9Vm/YxSvE1xAlVFSM.EDIkfGZo526w10pdNMIAEQpVTwLI5sy",
+      "created_at": "2026-08-20T15:19:59.763Z"
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "card_name": "Chase Sapphire Preferred",
+      "card_type": "visa",
+      "card_number_last4": "4259",
+      "balance": 5420.5,
+      "color_scheme": "indigo-emerald",
+      "created_at": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "card_name": "Amex Gold",
+      "card_type": "amex",
+      "card_number_last4": "1005",
+      "balance": 2150,
+      "color_scheme": "gold-amber",
+      "created_at": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "card_name": "Capital One Venture",
+      "card_type": "mastercard",
+      "card_number_last4": "8821",
+      "balance": 1230.15,
+      "color_scheme": "crimson-rose",
+      "created_at": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "card_name": "ICICIC",
+      "card_type": "amex",
+      "card_number_last4": "5555",
+      "balance": 10000,
+      "color_scheme": "indigo-emerald",
+      "created_at": "2026-08-05T18:38:54.925Z"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "card_name": "BOB",
+      "card_type": "visa",
+      "card_number_last4": "1111",
+      "balance": 30000,
+      "color_scheme": "crimson-rose",
+      "created_at": "2026-08-05T18:39:51.343Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "card_id": 1,
+      "type": "income",
+      "amount": 3500,
+      "category": "Salary",
+      "description": "Monthly Salary Paycheck",
+      "date": "2026-06-01T10:00:00Z",
+      "created_at": "2026-06-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "card_id": 1,
+      "type": "expense",
+      "amount": 120.5,
+      "category": "Food",
+      "description": "Grocery shopping at Whole Foods",
+      "date": "2026-06-05T15:30:00Z",
+      "created_at": "2026-06-05T15:30:00Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "card_id": 1,
+      "type": "expense",
+      "amount": 85,
+      "category": "Utilities",
+      "description": "Electric bill payment",
+      "date": "2026-06-10T08:15:00Z",
+      "created_at": "2026-06-10T08:15:00Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "card_id": 2,
+      "type": "expense",
+      "amount": 45,
+      "category": "Entertainment",
+      "description": "Movie tickets and snacks",
+      "date": "2026-06-12T19:45:00Z",
+      "created_at": "2026-06-12T19:45:00Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "card_id": 2,
+      "type": "expense",
+      "amount": 250,
+      "category": "Shopping",
+      "description": "New clothes purchase",
+      "date": "2026-06-18T12:00:00Z",
+      "created_at": "2026-06-18T12:00:00Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "card_id": 2,
+      "type": "income",
+      "amount": 450,
+      "category": "Freelance",
+      "description": "Web design side project payment",
+      "date": "2026-06-20T11:00:00Z",
+      "created_at": "2026-06-20T11:00:00Z"
+    },
+    {
+      "id": 7,
+      "user_id": 2,
+      "card_id": 4,
+      "type": "expense",
+      "amount": 10000,
+      "category": "Investment",
+      "description": "Stock Market Investment",
+      "date": "2026-08-05T18:39:00.000Z",
+      "created_at": "2026-08-05T18:39:26.152Z"
+    }
+  ]
+}
